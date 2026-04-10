@@ -1,0 +1,6 @@
+pyrogram
+TgCrypto
+yt-dlp
+wget
+pillow
+hachoir

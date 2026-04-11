@@ -1,6 +1,7 @@
 import asyncio
 import os
-from pyrogram import Client, InlineKeyboardButton, InlineKeyboardMarkup, InputMediaVideo, InputMediaDocument
+from pyrogram import Client, InlineKeyboardButton
+from pyrogram.types import InlineKeyboardMarkup, InputMediaVideo, InputMediaDocument
 from helper.ffmfunc import duration
 from helper.ytdlfunc import downloadvideocli, downloadaudiocli
 

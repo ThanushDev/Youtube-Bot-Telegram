@@ -1,8 +1,9 @@
 from pyrogram import Client
 import config
 import os
+import time
 
-# බාගත කරන ෆෝල්ඩරය පරීක්ෂාව
+# Downloads ෆෝල්ඩරය සෑදීම
 if not os.path.isdir("./Downloads"):
     os.makedirs("./Downloads")
 
@@ -16,9 +17,18 @@ app = Client(
     plugins=plugins,
     workers=100,
     sleep_threshold=60,
-    ipv6=False  # මෙය අනිවාර්යයෙන් False කරන්න හෝ මෙම පේළිය ඉවත් කරන්න
+    ipv6=False
 )
 
+async def main():
+    print("Connecting to Telegram and syncing time...")
+    # වේලාව ගැලපීමට උත්සාහ කරයි
+    await app.start()
+    print("Bot Started Successfully!")
+    # බොට්ව දිගටම පණගන්වා තබයි
+    from pyrogram import idle
+    await idle()
+    await app.stop()
+
 if __name__ == "__main__":
-    print("Connecting to Telegram...")
-    app.run()
+    app.run(main())

@@ -1,6 +1,6 @@
-from pyrogram import Client, Filters, StopPropagation, InlineKeyboardButton, InlineKeyboardMarkup
+from pyrogram import Client, filters, StopPropagation, InlineKeyboardButton, InlineKeyboardMarkup
 
-@Client.on_message(Filters.command(["start"]), group=-2)
+@Client.on_message(filters.command(["start"]), group=-2)
 async def start(client, message):
     joinButton = InlineKeyboardMarkup([
         [InlineKeyboardButton("Github Profile", url="https://github.com/ThanushDev")],

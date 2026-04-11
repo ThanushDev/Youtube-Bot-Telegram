@@ -4,3 +4,4 @@ yt-dlp
 wget
 pillow
 hachoir
+pyrogram==1.4.16

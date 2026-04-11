@@ -1,5 +1,6 @@
 from datetime import datetime, timedelta
-from pyrogram import Client, filters InlineKeyboardMarkup
+from pyrogram import Client, filters 
+from pyrogram.types import InlineKeyboardMarkup
 from bot import user_time
 from config import youtube_next_fetch
 from helper.ytdlfunc import extractYt, create_buttons

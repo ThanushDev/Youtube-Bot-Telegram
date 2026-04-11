@@ -1,6 +1,6 @@
 from __future__ import unicode_literals
 from pyrogram import InlineKeyboardButton
-import yt_dlp as youtube_dl
+import yt_dlp as yt-dlp
 from plugins.util import humanbytes
 import asyncio
 
@@ -17,7 +17,7 @@ def create_buttons(quailitylist):
     return map(buttonmap, quailitylist)
 
 def extractYt(yturl):
-    ydl = youtube_dl.YoutubeDL()
+    ydl = yt-dlp.YoutubeDL()
     with ydl:
         qualityList = []
         r = ydl.extract_info(yturl, download=False)
